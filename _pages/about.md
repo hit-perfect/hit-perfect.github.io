@@ -40,6 +40,7 @@ My research focuses on controllable video generation and interactive world model
 
 
 # 🔥 News
+- *2026.11*: &nbsp;✍️ SolarX-Team published a new technical blog, [SolarWM H3 + Memory](https://solarx-team.github.io/SolarWM-H3-Memory/).
 - *2026.10*: &nbsp;✍️ SolarX-team published two technical blogs: [SolarWM H3 Realtime Interaction](https://solarx-team.github.io/SolarWM-H3-Realtime/) and [H3 Streaming VAE Decoder](https://solarx-team.github.io/H3-Streaming-VAE-Decoder/).
 - *2026.09*: &nbsp;❤️ We released SolarWM and ReWorld, great works.
 <!-- - *2026.08*: &nbsp;❤️ We released the [Project Page](https://zhifeichen097.github.io/ReWorld/), [Code](https://github.com/zhifeichen097/ReWorld), and [Paper](https://arxiv.org/abs/2608.23565) of ReWorld. -->
@@ -212,6 +213,21 @@ Zhifei Chen<sup>*</sup>, Luozhou Wang<sup>*</sup>, Guibao Shen, Dongyu Yan, Shua
 
 # ✍️ Blogs
 {: id="-blogs"}
+
+<div class='paper-box blog-box'><div class='paper-box-image'><div><div class="badge">Blog</div><a href="https://solarx-team.github.io/SolarWM-H3-Memory/"><img src="images/Blogs/solarwm-h3-memory.gif" alt="Gallery comparison: the portrait is retained on revisit with memory (top); a yellow-and-blue painting changes to a triangular artwork without memory (bottom)" width="720" height="420" loading="lazy" decoding="async"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
+[SolarWM H3 + Memory](https://solarx-team.github.io/SolarWM-H3-Memory/)
+
+Zixin Zhang, Junchao Huang, **Yihua Du**, Dongyue Lu, Zhuoran Zhao, Xianghao Kong, Bohong Chen, Guian Fang, Dongyu Yan, Yaoyang Liu, Shengju Qian.
+
+<p class="blog-meta"><img src="images/Blogs/solarx-mark-square.svg" alt="SolarX-Team logo" width="24" height="24"> <span>SolarX-Team</span><span aria-hidden="true">·</span><time datetime="2026-11">2026.11</time></p>
+
+<span class="link-block">[<span class="icon"><i class="fab fa-github"></i></span> <a href="https://github.com/Junchao-cs/SolarWM" class="external-link button is-normal is-rounded is-dark" target="_blank"><span>Code</span></a>]</span>
+<span class="link-block">[<span class="icon"><i class="fas fa-home"></i></span> <a href="https://solarx-team.github.io/SolarWM-H3-Memory/" class="external-link button is-normal is-rounded is-dark" target="_blank"><span>Blog</span></a>]</span>
+
+</div>
+</div>
 
 <div class='paper-box blog-box'><div class='paper-box-image'><div><div class="badge">Blog</div><a href="https://solarx-team.github.io/SolarWM-H3-Realtime/"><img src="images/Blogs/solarwm-h3-speedup.gif" alt="Animated bar chart showing SolarWM H3 DiT acceleration from 7.09 to 31.49 FPS" width="800" height="392" loading="lazy" decoding="async"></a></div></div>
 <div class='paper-box-text' markdown="1">
