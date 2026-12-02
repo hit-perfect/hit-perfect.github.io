@@ -103,7 +103,7 @@ Junchao Huang, Guian Fang, Shengju Qian, Xianghao Kong, Zhuoran Zhao, Wei Huang,
 *denotes equal contribution, <sup>†</sup> denotes corresponding author
 
 <!-- StereoPilot -->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv 2025</div><img src='images/StereoPilot/parallel_vs_converged-preview.webp' alt="sym" width="1200" height="543" loading="lazy" decoding="async"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/StereoPilot/parallel_vs_converged-preview.webp' alt="sym" width="1200" height="543" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [StereoPilot: Learning Unified and Efficient Stereo Conversion via Generative Priors](https://arxiv.org/abs/2512.16915)
